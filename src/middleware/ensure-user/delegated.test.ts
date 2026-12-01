@@ -41,7 +41,8 @@ beforeAll(async () => {
       terms_accepted_at INTEGER,
       product_updates_opt_in INTEGER,
       product_updates_changed_at INTEGER,
-      last_active_organization_id TEXT
+      last_active_organization_id TEXT,
+      distance_unit TEXT
     );
   `);
 });
